@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-audit-showcase)](https://m8ven.ai/mcp/apumiaaifund/apumia-audit-showcase?s=readme)
+
 # apumia-audit-showcase-demo
 
 Public demo: apumia-audit-showcase (витрина Апумиа Аудит).
